@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+pydantic>=2
+requests
+numpy
+soundfile
+pillow
+fonttools
+# already installed in your environment: torch, qwen_tts

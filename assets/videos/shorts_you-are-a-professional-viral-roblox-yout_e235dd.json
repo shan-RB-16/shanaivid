@@ -1,0 +1,64 @@
+{
+  "title": "You're Not Alone In Space",
+  "description": "This space mystery unfolds in Roblox. Will you solve it before the next alien arrives?",
+  "hashtags": [
+    "#shorts",
+    "#space",
+    "#robox",
+    "#mystery",
+    "#alien"
+  ],
+  "claims_to_verify": [
+    "Roblox has a game called Space Station 13",
+    "The International Space Station orbits Earth at about 400 km altitude"
+  ],
+  "script": [
+    "You're not alone in space. I saw it.",
+    "I was in Space Station 13 when the lights went out.",
+    "My oxygen ran low, then vanished completely.",
+    "A shadow moved near my helmet. I turned slowly.",
+    "It wasn't human. It had no face or body, just pure darkness.",
+    "I screamed as the station shattered into pieces.",
+    "But that is not even the strangest part.",
+    "The eye showed me my own face, but I wasn't there anymore.",
+    "This was the first alien to ever see us. And it wants you too.",
+    "You're not alone in space anymore.",
+    "It's watching you now. Start again.",
+    "Follow for the real story, comment your guess!"
+  ],
+  "settings": {
+    "topic": "You are a professional viral Roblox YouTube Shorts storyteller.\n\nCreate an original, highly addictive Roblox story that makes viewers watch until the end and immediately want to replay it.\n\nRequirements:\n- Create a 60–90 second story.\n- Use currently popular Roblox games, experiences, memes, or trends as inspiration. Do not pretend to know live trends if you don't have current information.\n- Choose a powerful genre: horror, mystery, betrayal, survival, emotional drama, or unexpected comedy.\n- Start with an unbelievable, curiosity-provoking hook in the first 2 seconds.\n- Make something interesting happen every 3–5 seconds. Never allow boring moments.\n- Build suspense continuously with unexpected discoveries and escalating danger.\n- Include at least two clever plot twists. The final twist must change the meaning of something shown earlier.\n- Plant a hidden visual clue that viewers will notice only when they rewatch.\n- Use simple, natural English and short, powerful narration sentences.\n- Make the characters memorable and their actions believable within Roblox gameplay.\n- Make the story original, not copied from existing YouTube videos.\n- End with a shocking revelation or a seamless loop connecting to the opening.\n- Avoid generic storytelling, predictable endings, unnecessary explanations, and filler.\n\nThe story must be optimized for YouTube Shorts retention, replay value, curiosity, and comments.\n\nCreate a story so interesting that viewers feel they MUST watch it again to understand what happened.\n\nChoose the strongest story idea yourself. Do not ask me questions.",
+    "duration": 75,
+    "resolution": "1080x1920",
+    "speaker": "Aiden",
+    "subtitles": {
+      "position": "bottom",
+      "font": "Arial",
+      "size": 1.0,
+      "color": "#FFFFFF",
+      "highlight": "#FFD400",
+      "outline_color": "#000000",
+      "outline": 0.3,
+      "uppercase": true,
+      "box": false,
+      "words_per_line": 4
+    },
+    "music": {
+      "mode": "builtin",
+      "mood": "tense",
+      "filename": null,
+      "volume": 0.28
+    },
+    "sfx": true,
+    "progress_bar": true,
+    "hook_overlay": true,
+    "keyword_pops": true,
+    "cta_overlay": true,
+    "transition_style": "mixed",
+    "quality": "standard",
+    "channel_name": "shanstry",
+    "review_script": true
+  },
+  "duration_seconds": 43.16,
+  "video": "shorts_you-are-a-professional-viral-roblox-yout_e235dd.mp4"
+}

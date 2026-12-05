@@ -1,0 +1,63 @@
+{
+  "title": "Why Venus is hell - but it's not the real reason",
+  "description": "Venus has extreme conditions making it one of the most hostile planets. Learn why it's called 'hell' and what makes it truly dangerous.",
+  "hashtags": [
+    "#shorts",
+    "#space",
+    "#venus",
+    "#astronomy",
+    "#planetaryscience"
+  ],
+  "claims_to_verify": [
+    "Venus has a surface temperature of about 467°C (872°F)",
+    "Venus's atmosphere is mostly carbon dioxide with sulfuric acid clouds"
+  ],
+  "script": [
+    "This planet is hotter than your kitchen stove.",
+    "But Venus is not even close to Earth's temperature.",
+    "Its atmosphere traps heat like a giant greenhouse.",
+    "Venus's surface is hotter than Mercury.",
+    "That is not even the strangest part.",
+    "Its atmosphere is mostly carbon dioxide with sulfuric acid clouds.",
+    "The real hell is the pressure crushing your body.",
+    "Surface pressure equals 92 Earth atmospheres.",
+    "You'd die in seconds without protection.",
+    "This planet is hotter than your kitchen stove.",
+    "Follow for part two! Comment your take."
+  ],
+  "settings": {
+    "topic": "Why Venus is hell",
+    "duration": 60,
+    "resolution": "1080x1920",
+    "speaker": "Aiden",
+    "subtitles": {
+      "position": "bottom",
+      "font": "Arial",
+      "size": 1.0,
+      "color": "#FFFFFF",
+      "highlight": "#FFD400",
+      "outline_color": "#000000",
+      "outline": 0.3,
+      "uppercase": true,
+      "box": false,
+      "words_per_line": 4
+    },
+    "music": {
+      "mode": "builtin",
+      "mood": "mysterious",
+      "filename": null,
+      "volume": 0.28
+    },
+    "sfx": true,
+    "progress_bar": true,
+    "hook_overlay": true,
+    "keyword_pops": true,
+    "cta_overlay": true,
+    "transition_style": "mixed",
+    "quality": "standard",
+    "channel_name": "",
+    "review_script": true
+  },
+  "duration_seconds": 35.53,
+  "video": "shorts_why-venus-is-hell_df57c0.mp4"
+}

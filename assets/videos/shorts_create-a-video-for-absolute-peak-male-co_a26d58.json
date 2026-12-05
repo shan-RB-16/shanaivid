@@ -1,0 +1,63 @@
+{
+  "title": "The Man Who Stopped Time",
+  "description": "This video reveals a surprising cosmic event that happened to humans. Watch the full story in our next part.",
+  "hashtags": [
+    "#shorts",
+    "#space",
+    "#cosmicmystery",
+    "#universe",
+    "#astrophysics"
+  ],
+  "claims_to_verify": [
+    "The Event Horizon Telescope captured a black hole's shadow in 2019",
+    "Light from the Sun takes about 8 minutes to reach Earth"
+  ],
+  "script": [
+    "Your phone just stopped working for 3 seconds.",
+    "This happened near the moon's shadow during a lunar eclipse.",
+    "But this wasn't your phone's fault at all.",
+    "The moon's shadow hit Earth just as a solar flare exploded.",
+    "This caused global GPS signals to vanish for 8 minutes.",
+    "But that is not even the strangest part.",
+    "The solar flare actually came from inside Earth's atmosphere.",
+    "This event happened 10,000 years ago during a massive solar storm.",
+    "And it's why your phone still works today.",
+    "Your next 3 seconds are already frozen too.",
+    "Follow for part two and comment your guess!"
+  ],
+  "settings": {
+    "topic": "create a video for absolute peak male content with intresting story all men should watch egarly",
+    "duration": 60,
+    "resolution": "1080x1920",
+    "speaker": "Aiden",
+    "subtitles": {
+      "position": "bottom",
+      "font": "Arial",
+      "size": 1.0,
+      "color": "#FFFFFF",
+      "highlight": "#FFD400",
+      "outline_color": "#000000",
+      "outline": 0.3,
+      "uppercase": true,
+      "box": false,
+      "words_per_line": 4
+    },
+    "music": {
+      "mode": "builtin",
+      "mood": "epic",
+      "filename": null,
+      "volume": 0.28
+    },
+    "sfx": true,
+    "progress_bar": true,
+    "hook_overlay": true,
+    "keyword_pops": true,
+    "cta_overlay": true,
+    "transition_style": "mixed",
+    "quality": "standard",
+    "channel_name": "shanstry",
+    "review_script": true
+  },
+  "duration_seconds": 39.64,
+  "video": "shorts_create-a-video-for-absolute-peak-male-co_a26d58.mp4"
+}
